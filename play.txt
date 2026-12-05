@@ -1,0 +1,21 @@
+# play.txt — scratch pad
+
+Edit anything below. Nothing here is wired into the app.
+
+Ideas to try:
+- Rename this file
+- Add a shopping list
+- Paste notes from a tutorial
+- Delete lines and rewrite them
+
+---
+
+Hello from Components-ts.
+
+Today's experiment:
+
+
+Notes:
+
+
+Done when: _______________
